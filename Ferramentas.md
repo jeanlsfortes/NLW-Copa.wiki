@@ -5,4 +5,5 @@ como testar:
 - digite "node -v" na máquina para saber se está instalado e a versão do node
 - digite "mpm -v" na máquina para saber se está instalado e a versão do npm
 
-# 
+# Fastify
+É um framework web para Noje.js com foco em performance e baixo overhead (é qualquer combinação de tempo computacional excessivo ou indireto) resumidamente ele é para ser rápido.
